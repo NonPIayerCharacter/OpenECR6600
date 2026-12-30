@@ -73,6 +73,7 @@ SECTIONS
 	//*libdrivers.a:(.text .text.*)
 	//*libos.a:(.text .text.*)
 	*libos.a:irq.o(.text .text.*)
+	*libos.a:os_hal_freertos.o(.text.system_irq_save .text.system_irq_restore)
 	*libos.a:list.o(.text .text.*)
 	*libos.a:queue.o(.text .text.*)
 	*libos.a:tasks.o(.text .text.*)
